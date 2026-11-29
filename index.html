@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sneha Paste — Animator &amp; Motion Graphics Designer</title>
+  <meta name="description" content="Portfolio of Sneha Paste, an Animator & Motion Graphics Designer.">
+  <meta name="theme-color" content="#4D1321">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero/pose_00.webp">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="hero__bar">
+      <span>Sneha Paste</span>
+      <span>Animator &amp; Motion Graphics Designer</span>
+    </div>
+
+    <div class="hero__copy">
+      <p class="hero__hey"><span class="mask"><span class="rise" style="--d:.15s">Hey there</span></span></p>
+      <h1 class="hero__name" aria-label="I'm Sneha">
+        <span class="mask"><span class="rise" style="--d:.28s">I’m</span></span>
+        <span class="mask"><span class="rise" style="--d:.38s">Sneha</span></span>
+      </h1>
+    </div>
+
+    <div class="hero__figure" aria-hidden="true">
+      <div class="hero__float" id="heroFloat">
+        <img id="heroFallback" src="assets/hero/pose_00.webp" alt="">
+        <canvas id="heroCanvas" width="1280" height="1080"></canvas>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav" id="nav" aria-label="Main">
+    <a class="nav__brand" href="#top">Sneha Paste</a>
+    <ul><li><a data-nav href="#about">About</a></li><li><a data-nav href="#experience">Experience</a></li><li><a data-nav href="#work">Work</a></li><li><a data-nav href="#feedback">Feedback</a></li><li><a data-nav href="#contact">Contact</a></li></ul>
+    <button class="nav__btn" id="navBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </nav>
+  <div class="menu" id="menu" aria-label="Menu"><a data-nav href="#about">About</a><a data-nav href="#experience">Experience</a><a data-nav href="#work">Work</a><a data-nav href="#feedback">Feedback</a><a data-nav href="#contact">Contact</a></div>
+
+  <main>
+    <!-- 1 · moving showcase -->
+    <section class="mq tex idle" id="showcase" aria-label="Selected projects">
+      <div class="lab"><span>Selected projects</span><span>Hover to pause · click to open</span></div>
+      <div id="mqRows"></div>
+    </section>
+
+    <!-- 2 · about -->
+    <section class="tex sec sec--cream" id="about">
+      <div class="lab"><span>01 — About</span><span>Animation Design</span></div>
+      <h2 class="h2 ab__h rv"><span class="mask"><span class="rise">About me</span></span></h2>
+      <div class="ab__intro">
+        <p class="ab__lede">Hey, I’m Sneha, an <em>Animation Designer</em> and <em>Motion Graphics Designer</em> who loves bringing ideas to life through <em>visual storytelling</em>.</p>
+        <p class="ab__body">I’m drawn to the creative process behind a project, understanding a brand, finding the right story to tell, developing concepts and translating them into visuals through storyboarding, animation and motion design.</p>
+      </div>
+      <div class="ab__cols">
+        <div class="ab__blk ab__edu rv">
+          <h3 class="ab__k"><span>01</span><em class="ser">Education</em></h3>
+          <div class="edu"><span class="edu__yr">2023–27</span><div><p class="edu__t">Bachelor’s in Animation Design</p><p class="edu__s">Avantika University (MIT Indore)</p></div></div>
+          <div class="edu"><span class="edu__yr">2021–23</span><div><p class="edu__t">Higher Secondary Education</p><p class="edu__s">Shree Samarth Krupa English Medium School, Ratnagiri</p></div></div>
+        </div>
+        <div class="ab__blk ab__skills rv" style="--d:.1s">
+          <h3 class="ab__k"><span>02</span><em class="ser">Skills</em></h3>
+          <ul class="sk"><li><i>01</i>2D &amp; 3D Animation</li><li><i>02</i>Digital Illustration</li><li><i>03</i>Art Direction</li><li><i>04</i>Teamwork &amp; Communication</li></ul>
+        </div>
+      </div>
+      <div class="ab__blk ab__tools rv">
+        <h3 class="ab__k"><span>03</span><em class="ser">Software &amp; tools</em></h3>
+        <div class="tools"><div class="tg"><h4>2D &amp; 3D Animation, Motion Graphics</h4><ul><li class="tool"><span class="tool__t"><img src="assets/logos/after-effects.png" alt="" loading="lazy"></span>After Effects</li><li class="tool"><span class="tool__t"><img src="assets/logos/premiere-pro.png" alt="" loading="lazy"></span>Premiere Pro</li><li class="tool"><span class="tool__t"><img src="assets/logos/maya.png" alt="" loading="lazy"></span>Maya</li><li class="tool"><span class="tool__t"><img src="assets/logos/krita.png" alt="" loading="lazy"></span>Krita</li></ul></div><div class="tg"><h4>Illustration &amp; Design</h4><ul><li class="tool"><span class="tool__t"><img src="assets/logos/photoshop.png" alt="" loading="lazy"></span>Photoshop</li><li class="tool"><span class="tool__t"><img src="assets/logos/illustrator.png" alt="" loading="lazy"></span>Illustrator</li></ul></div><div class="tg"><h4>AI Tools</h4><ul><li class="tool"><span class="tool__t"><img src="assets/logos/chatgpt.png" alt="" loading="lazy"></span>ChatGPT</li><li class="tool"><span class="tool__t"><img src="assets/logos/gemini.png" alt="" loading="lazy"></span>Gemini</li><li class="tool"><span class="tool__t"><img src="assets/logos/higgsfield.png" alt="" loading="lazy"></span>Higgsfield</li></ul></div></div>
+      </div>
+      <div class="ab__blk ab__also rv">
+        <h3 class="ab__k"><span>04</span><em class="ser">Extra-curriculars &amp; certifications</em></h3>
+        <div class="also">
+          <div><b>AI Video School: Veo, Seedance &amp; Kling</b><span>Udemy · Sept 2026</span></div>
+          <div><b>The Ultimate Digital Painting Course</b><span>Udemy · Aug 2026</span></div>
+          <div><b>Placement Coordinator</b><span>Avantika University · Feb 2024 – May 2025</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · experience -->
+    <section class="tex sec sec--char" id="experience">
+      <div class="lab"><span>02 — Experience</span><span>Pick a row to see the work</span></div>
+      <h2 class="h2 rv "><span class="mask"><span class="rise" style="--d:0.0s">Experience</span></span></h2>
+      <div class="xp__list" id="xpList"></div>
+      <div class="xp__peek" id="xpPeek" aria-hidden="true"><img alt=""></div>
+    </section>
+
+    <!-- 4 · selected work -->
+    <section class="tex sec sec--plum" id="work">
+      <div class="lab"><span>03 — Selected work</span><span>Pick a brand</span></div>
+      <h2 class="h2 rv "><span class="mask"><span class="rise" style="--d:0.0s">Selected work</span></span></h2>
+      <div class="wk__tabs" id="wkTabs" role="tablist" aria-label="Brands"></div>
+      <div class="wk__panel" id="wkPanel" role="tabpanel" aria-live="polite"></div>
+    </section>
+
+    <!-- 5 · feedback -->
+    <section class="tex sec sec--cream" id="feedback">
+      <div class="lab"><span>04 — Feedback</span><span>Clients</span></div>
+      <h2 class="h2 rv"><span class="mask"><span class="rise">Client feedbacks</span></span></h2>
+      <div class="chat" id="fbRoot" role="list" aria-label="Feedback from clients"></div>
+    </section>
+
+    <!-- 6 · contact -->
+    <section class="tex sec sec--plum ct" id="contact">
+      <div>
+        <div class="lab"><span>05 — Contact</span><span>Say hello</span></div>
+        <p class="ct__top rv">Have something interesting in mind?</p>
+        <h2 class="h2 rv ct__big"><span class="mask"><span class="rise" style="--d:0.0s">Let’s make</span></span><span class="mask"><span class="rise" style="--d:0.1s">it happen.</span></span></h2>
+        <a class="ct__mail rv" href="mailto:spaste612@gmail.com" data-mail="text">spaste612@gmail.com</a>
+        <div class="ct__row rv">
+          <a class="btn" data-magnet href="assets/resume/Sneha_Paste_CV_2026.pdf" download="Sneha_Paste_CV_2026.pdf" data-link="resume">Download resume ↓</a>
+          <a class="l" data-link="behance" href="https://www.behance.net/snehapaste3" target="_blank" rel="noopener">Behance</a>
+          <a class="l" data-link="linkedin" href="https://www.linkedin.com/in/sneha-paste-6b284b354/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="l" data-link="instagram" href="https://www.instagram.com/sneha.scribbles/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <div class="tick" id="tick"></div>
+    </section>
+  </main>
+
+  <footer class="foot"><span>© 2026 Sneha Paste</span><a href="#top">Back to top ↑</a></footer>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project preview" aria-hidden="true">
+    <div class="lb__top"><button class="lb__x" id="lbClose" type="button">Close ✕</button></div>
+    <div class="lb__stage" id="lbStage"></div>
+    <div class="lb__bar">
+      <div><h3 class="lb__t" id="lbT"></h3><span class="lb__b" id="lbB"></span><p class="lb__d" id="lbD"></p></div>
+      <div class="lb__nav"><button id="lbPrev" type="button" aria-label="Previous">←</button><button id="lbNext" type="button" aria-label="Next">→</button></div>
+    </div>
+  </div>
+
+
+  <script src="assets/hero/frames.js" defer></script>
+  <script src="js/hero.js" defer></script>
+  <script src="assets/work/media.js" defer></script>
+  <script src="js/content.js" defer></script>
+  <script src="js/sections.js" defer></script>
+</body>
+</html>

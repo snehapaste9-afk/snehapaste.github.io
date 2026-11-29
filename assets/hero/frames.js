@@ -1,0 +1,1 @@
+window.HERO_FRAMES = {"w": 1280, "h": 1080, "fps": 24, "files": ["pose_00.webp", "pose_01.webp", "pose_02.webp", "pose_03.webp", "pose_04.webp", "pose_05.webp", "pose_06.webp", "pose_07.webp"], "timeline": [0, 0, 0, 1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 4, 5, 5, 6, 6, 6, 6, 7]};
